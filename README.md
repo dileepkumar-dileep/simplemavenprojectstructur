@@ -1,0 +1,2 @@
+# simplemavenprojectstructur
+java project
